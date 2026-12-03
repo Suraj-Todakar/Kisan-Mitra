@@ -1,0 +1,76 @@
+{
+  "model": "fertilizer_suggestion",
+  "dataset_source": "synthetic_smoke_test",
+  "num_rows": 630,
+  "num_classes": 7,
+  "classes": [
+    "10-26-26",
+    "14-35-14",
+    "17-17-17",
+    "20-20",
+    "28-28",
+    "DAP",
+    "Urea"
+  ],
+  "test_accuracy": 0.881,
+  "test_macro_f1": 0.8775,
+  "classification_report": {
+    "10-26-26": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1-score": 0.9473684210526315,
+      "support": 18.0
+    },
+    "14-35-14": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8888888888888888,
+      "support": 18.0
+    },
+    "17-17-17": {
+      "precision": 0.7368421052631579,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.7567567567567568,
+      "support": 18.0
+    },
+    "20-20": {
+      "precision": 0.9473684210526315,
+      "recall": 1.0,
+      "f1-score": 0.972972972972973,
+      "support": 18.0
+    },
+    "28-28": {
+      "precision": 0.7857142857142857,
+      "recall": 0.6111111111111112,
+      "f1-score": 0.6875,
+      "support": 18.0
+    },
+    "DAP": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8888888888888888,
+      "support": 18.0
+    },
+    "Urea": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 18.0
+    },
+    "accuracy": 0.8809523809523809,
+    "macro avg": {
+      "precision": 0.8782432271154076,
+      "recall": 0.8809523809523808,
+      "f1-score": 0.8774822755085913,
+      "support": 126.0
+    },
+    "weighted avg": {
+      "precision": 0.8782432271154075,
+      "recall": 0.8809523809523809,
+      "f1-score": 0.8774822755085913,
+      "support": 126.0
+    }
+  },
+  "artifact_path": "C:\\Users\\suraj\\Downloads\\Kisan-Mitra\\backend\\ml\\artifacts\\fertilizer_model.joblib",
+  "plot_path": "C:\\Users\\suraj\\Downloads\\Kisan-Mitra\\backend\\ml\\artifacts\\plots\\fertilizer_confusion_matrix.png"
+}

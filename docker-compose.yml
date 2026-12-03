@@ -1,0 +1,51 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: kisanmitra-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: kisanmitra
+      MYSQL_USER: kisanmitra
+      MYSQL_PASSWORD: kisanmitra_password
+      MYSQL_ROOT_PASSWORD: kisanmitra_root_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "kisanmitra", "-pkisanmitra_password"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: kisanmitra-backend
+    restart: unless-stopped
+    env_file:
+      - backend/.env
+    environment:
+      DATABASE_URL: mysql+pymysql://kisanmitra:kisanmitra_password@db:3306/kisanmitra
+      USE_SQLITE_FALLBACK: "false"
+      CORS_ORIGINS: http://localhost:5173,http://localhost:3000
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: kisanmitra-frontend
+    restart: unless-stopped
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  mysql_data:

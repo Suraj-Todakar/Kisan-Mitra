@@ -1,0 +1,11 @@
+{
+  "model": "crop_yield_prediction",
+  "algorithm": "HistGradientBoostingRegressor",
+  "dataset_source": "synthetic_smoke_test",
+  "num_rows": 1200,
+  "r2": 0.9907,
+  "mae": 1.46,
+  "rmse": 2.7877,
+  "artifact_path": "C:\\Users\\suraj\\Downloads\\Kisan-Mitra\\backend\\ml\\artifacts\\yield_model.joblib",
+  "plot_path": "C:\\Users\\suraj\\Downloads\\Kisan-Mitra\\backend\\ml\\artifacts\\plots\\yield_actual_vs_predicted.png"
+}

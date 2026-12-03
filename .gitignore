@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Environment
+.env
+backend/.env
+frontend/.env
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# ML Models & Datasets (large artifacts)
+data/
+*.csv
+*.zip
+*.tar.gz
+backend/ml/artifacts/*.keras
+backend/ml/artifacts/*.tflite
+backend/ml/artifacts/*.joblib
+backend/ml/artifacts/*.pkl
+!backend/ml/artifacts/.gitkeep
+
+# Uploads & logs
+uploads/
+logs/
+.DS_Store
+Thumbs.db
