@@ -72,9 +72,6 @@ WEATHER_API_KEY=your_key_here
 
 Then open `http://localhost:5000` in your browser.
 
-## 📸 Screenshots
-
-<Add screenshots here: ![Home](screenshots/home.png)>
 
 ## 🔮 Future Improvements
 
